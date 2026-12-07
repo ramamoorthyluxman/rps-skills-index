@@ -1,0 +1,6 @@
+repo: Flanders-Make-vzw/heal_kuka_kr_quantec_palletizer
+path: skills/pickit_hand_eye_calibration_fixed
+tag: skill-pickit_hand_eye_calibration_fixed-v0.1.4
+description: Calibrates a Pickit camera fixed in the cell (multi-pose), the calibration
+  plate on the robot, from a start view of the plate, planning the poses automatically
+validated: cell2, cell5, kuka cell
