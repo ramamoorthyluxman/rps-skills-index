@@ -1,0 +1,20 @@
+repo: Flanders-Make-vzw/heal_kuka_kr_quantec_palletizer
+path: skills/fm_sr_pickit_hand_eye_calibration_fixed_bt_lib
+tag: pkg-fm_sr_pickit_hand_eye_calibration_fixed_bt_lib-v0.1.5
+description: Behavior tree nodes of the SIMROP skill pickit_hand_eye_calibration_fixed.
+deb:
+  file: ros-jazzy-fm-sr-pickit-hand-eye-calibration-fixed-bt-lib_0.1.5_amd64.deb
+  arch: amd64
+  ros_distro: jazzy
+  built_with:
+    ament_index_cpp: 1.8.4
+    behaviortree_cpp: 4.11.0
+    geometry_msgs: 5.3.8
+    moveit_msgs: 2.6.0
+    pickit_msgs: 0.0.0
+    rclcpp: 28.1.23
+    rclcpp_action: 28.1.23
+    sensor_msgs: 5.3.8
+    shape_msgs: 5.3.8
+    std_srvs: 5.3.8
+    tf2_ros: 0.36.23
