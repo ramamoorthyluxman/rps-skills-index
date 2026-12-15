@@ -1,0 +1,15 @@
+repo: Flanders-Make-vzw/AKS
+path: skills/fm_sr_pickit_hand_eye_calibration_camera_on_robot_bt_lib
+tag: pkg-fm_sr_pickit_hand_eye_calibration_camera_on_robot_bt_lib-v0.1.2
+description: Behavior tree nodes of the SIMROP skill pickit_hand_eye_calibration_camera_on_robot.
+deb:
+  file: ros-jazzy-fm-sr-pickit-hand-eye-calibration-camera-on-robot-bt-lib_0.1.2_amd64.deb
+  arch: amd64
+  ros_distro: jazzy
+  built_with:
+    behaviortree_cpp: 4.11.0
+    geometry_msgs: 5.3.8
+    moveit_msgs: 2.6.0
+    rclcpp: 28.1.23
+    sensor_msgs: 5.3.8
+    urdf: 2.10.1
