@@ -1,0 +1,6 @@
+repo: Flanders-Make-vzw/AKS
+path: skills/pickit_hand_eye_calibration_camera_on_robot
+tag: skill-pickit_hand_eye_calibration_camera_on_robot-v0.1.3
+description: Calibrates a robot-mounted Pickit camera (multi-pose) from a start view
+  of the plate, planning the poses automatically
+validated: on cell2 and cell1
